@@ -1,5 +1,5 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[0;93m2026-12-11 12:02:10.615660829 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-GTA 6 game id 1867279146; 55 usable clips
-rendered: reggie dealing direct psychic damage to woolie | WoolieVersus GTA 6 #shorts (55s, 3644 views)
-uploaded https://youtube.com/shorts/sfukRlR02eg
+[0;93m2026-12-12 05:50:37.276507215 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+GTA 6 game id 1867279146; 47 usable clips
+rendered: Evicted from yet another house, Erobb dances with his new girl from Antarctica | GTA 6 #shorts (22s, 4675 views)
+uploaded https://youtube.com/shorts/WP-GJIyyIH0
