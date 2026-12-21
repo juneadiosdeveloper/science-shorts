@@ -1,5 +1,12 @@
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[0;93m2026-12-21 05:29:58.164860817 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-GTA 6 game id 1867279146; 41 usable clips
-rendered: I FOUND MY BABY | ZoReee GTA 6 #shorts (30s, 2013 views)
-uploaded https://youtube.com/shorts/lngIfmF69Ro
+GTA 6 game id 1867279146; 34 usable clips
+Traceback (most recent call last):
+  File "/home/runner/work/science-shorts/science-shorts/gta6-bot/bot.py", line 324, in <module>
+    main()
+  File "/home/runner/work/science-shorts/science-shorts/gta6-bot/bot.py", line 292, in main
+    yt = None if dry else yt_access_token(s)
+                          ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/science-shorts/science-shorts/gta6-bot/bot.py", line 225, in yt_access_token
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/models.py", line 1024, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://oauth2.googleapis.com/token
